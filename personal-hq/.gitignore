@@ -1,0 +1,18 @@
+# Personal data you might not want in git
+# Uncomment these if you want to keep them private
+# /clients/
+# /invoices/
+# /notes/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Drafts archive
+/writing/drafts/.archived/
+
+# Temporary files
+*.tmp
+*.swp
+.DS_Store

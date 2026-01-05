@@ -1,0 +1,29 @@
+{
+  "invoice_number": "INV-202512-XYZ789",
+  "client": "Startup XYZ",
+  "amount": 5000.00,
+  "description": "Launch Package - Phase 1",
+  "line_items": [
+    {
+      "description": "Product positioning document",
+      "quantity": 1,
+      "rate": 2000.00
+    },
+    {
+      "description": "Website copy - homepage + 3 pages",
+      "quantity": 1,
+      "rate": 2000.00
+    },
+    {
+      "description": "Launch email sequence (3 emails)",
+      "quantity": 1,
+      "rate": 1000.00
+    }
+  ],
+  "status": "paid",
+  "date": "2024-12-15",
+  "due_date": "2025-01-14",
+  "created_at": "2024-12-15T09:00:00",
+  "paid_at": "2024-12-28T14:30:00",
+  "notes": "Paid early!"
+}

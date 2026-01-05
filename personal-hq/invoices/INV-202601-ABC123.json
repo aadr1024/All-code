@@ -1,0 +1,19 @@
+{
+  "invoice_number": "INV-202601-ABC123",
+  "client": "Acme Corp",
+  "amount": 3000.00,
+  "description": "January 2026 Monthly Retainer",
+  "line_items": [
+    {
+      "description": "Monthly content strategy retainer",
+      "quantity": 1,
+      "rate": 3000.00
+    }
+  ],
+  "status": "unpaid",
+  "date": "2026-01-01",
+  "due_date": "2026-01-31",
+  "created_at": "2026-01-01T10:00:00",
+  "paid_at": null,
+  "notes": ""
+}
